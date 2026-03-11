@@ -1,5 +1,9 @@
 debug_mode = 1
 
+# Randomization setting
+deterministic_seed_enable = 1
+global_random_seed = 42
+
 # filename setting
 dpdata_filename = '../../data/dp/mst_data.txt'
 tunneled_pkt_filename_wo_rate_control = "../../data/usb/tunneled_pkt_no_rate_control.txt"
